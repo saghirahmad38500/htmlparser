@@ -1,0 +1,330 @@
+{
+    "jsonapi": {
+        "version": "1.1",
+        "meta": {
+            "links": {
+                "self": {
+                    "href": "http://jsonapi.org/format/1.1/"
+                }
+            }
+        }
+    },
+    "data": [
+        {
+            "type": "node--page",
+            "id": "3434fabd-1fde-48cc-b321-04424a60b606",
+            "links": {
+                "self": {
+                    "href": "https://pp52c03655dev.prod.acquia-sites.com/jsonapi/node/page/3434fabd-1fde-48cc-b321-04424a60b606?resourceVersion=id%3A61"
+                },
+                "working-copy": {
+                    "href": "https://pp52c03655dev.prod.acquia-sites.com/jsonapi/node/page/3434fabd-1fde-48cc-b321-04424a60b606?resourceVersion=rel%3Aworking-copy"
+                }
+            },
+            "attributes": {
+                "drupal_internal__nid": 46,
+                "drupal_internal__vid": 61,
+                "langcode": "en",
+                "revision_timestamp": "2026-06-26T06:44:32+00:00",
+                "revision_log": null,
+                "status": true,
+                "title": "A PDF Document Page",
+                "created": "2026-06-25T18:19:05+00:00",
+                "changed": "2026-06-26T06:44:32+00:00",
+                "promote": false,
+                "sticky": false,
+                "default_langcode": true,
+                "revision_translation_affected": true,
+                "moderation_state": "published",
+                "metatag": [
+                    {
+                        "tag": "meta",
+                        "attributes": {
+                            "name": "title",
+                            "content": "A PDF Document Page | oneteg"
+                        }
+                    },
+                    {
+                        "tag": "meta",
+                        "attributes": {
+                            "name": "description",
+                            "content": "Welcome to our product documentation center. This guide provides detailed information about features, configuration options, best practices, and troubleshooting procedures."
+                        }
+                    },
+                    {
+                        "tag": "link",
+                        "attributes": {
+                            "rel": "canonical",
+                            "href": "https://pp52c03655dev.prod.acquia-sites.com/jsonapi/node/page"
+                        }
+                    },
+                    {
+                        "tag": "link",
+                        "attributes": {
+                            "rel": "shortlink",
+                            "href": "https://pp52c03655dev.prod.acquia-sites.com/"
+                        }
+                    },
+                    {
+                        "tag": "link",
+                        "attributes": {
+                            "rel": "image_src",
+                            "href": "https://pp52c03655dev.prod.acquia-sites.com/sites/default/files/styles/social_media_facebook/public/2026-03/prazanthy-ramesh-LcVRYQRg2ns-unsplash.jpg.avif?itok=tMsduL2j"
+                        }
+                    },
+                    {
+                        "tag": "meta",
+                        "attributes": {
+                            "name": "referrer",
+                            "content": "unsafe-url"
+                        }
+                    },
+                    {
+                        "tag": "meta",
+                        "attributes": {
+                            "name": "rights",
+                            "content": "Copyright © All rights reserved."
+                        }
+                    },
+                    {
+                        "tag": "meta",
+                        "attributes": {
+                            "property": "og:site_name",
+                            "content": "oneteg"
+                        }
+                    },
+                    {
+                        "tag": "meta",
+                        "attributes": {
+                            "property": "og:type",
+                            "content": "article"
+                        }
+                    },
+                    {
+                        "tag": "meta",
+                        "attributes": {
+                            "property": "og:url",
+                            "content": "https://pp52c03655dev.prod.acquia-sites.com/jsonapi/node/page"
+                        }
+                    },
+                    {
+                        "tag": "meta",
+                        "attributes": {
+                            "property": "og:title",
+                            "content": "A PDF Document Page"
+                        }
+                    },
+                    {
+                        "tag": "meta",
+                        "attributes": {
+                            "property": "og:description",
+                            "content": "Welcome to our product documentation center. This guide provides detailed information about features, configuration options, best practices, and troubleshooting procedures."
+                        }
+                    },
+                    {
+                        "tag": "meta",
+                        "attributes": {
+                            "property": "og:image",
+                            "content": "https://pp52c03655dev.prod.acquia-sites.com/sites/default/files/styles/social_media_facebook/public/2026-03/prazanthy-ramesh-LcVRYQRg2ns-unsplash.jpg.avif?itok=tMsduL2j"
+                        }
+                    },
+                    {
+                        "tag": "meta",
+                        "attributes": {
+                            "property": "og:image:type",
+                            "content": "image/avif"
+                        }
+                    },
+                    {
+                        "tag": "meta",
+                        "attributes": {
+                            "property": "og:image:width",
+                            "content": "1200"
+                        }
+                    },
+                    {
+                        "tag": "meta",
+                        "attributes": {
+                            "property": "og:image:height",
+                            "content": "630"
+                        }
+                    },
+                    {
+                        "tag": "meta",
+                        "attributes": {
+                            "property": "og:image:alt",
+                            "content": "A headshot of a deer looking directly at the camera."
+                        }
+                    },
+                    {
+                        "tag": "meta",
+                        "attributes": {
+                            "property": "og:updated_time",
+                            "content": "2026-06-26T16:44:32+10:00"
+                        }
+                    },
+                    {
+                        "tag": "meta",
+                        "attributes": {
+                            "name": "twitter:card",
+                            "content": "summary_large_image"
+                        }
+                    },
+                    {
+                        "tag": "meta",
+                        "attributes": {
+                            "name": "twitter:title",
+                            "content": "A PDF Document Page"
+                        }
+                    },
+                    {
+                        "tag": "meta",
+                        "attributes": {
+                            "name": "twitter:description",
+                            "content": "Welcome to our product documentation center. This guide provides detailed information about features, configuration options, best practices, and troubleshooting procedures."
+                        }
+                    },
+                    {
+                        "tag": "meta",
+                        "attributes": {
+                            "name": "twitter:image:alt",
+                            "content": "A headshot of a deer looking directly at the camera."
+                        }
+                    },
+                    {
+                        "tag": "meta",
+                        "attributes": {
+                            "name": "twitter:image",
+                            "content": "https://pp52c03655dev.prod.acquia-sites.com/sites/default/files/styles/social_media_x/public/2026-03/prazanthy-ramesh-LcVRYQRg2ns-unsplash.jpg.avif?itok=Qw5xiRIW"
+                        }
+                    }
+                ],
+                "path": {
+                    "alias": "/pdf-document-page",
+                    "pid": 161,
+                    "langcode": "en"
+                },
+                "publish_on": null,
+                "unpublish_on": null,
+                "publish_state": null,
+                "unpublish_state": null,
+                "sae_exclude": false,
+                "field_content": {
+                    "value": "<p>Welcome to our product documentation center. This guide provides detailed information about features, configuration options, best practices, and troubleshooting procedures.</p><drupal-media data-entity-type=\"media\" data-entity-uuid=\"07b7aa33-3b20-4719-a857-9bd05cb8091a\">&nbsp;</drupal-media><p><br>The attached PDF contains comprehensive documentation designed to help users understand and effectively utilize the platform. Topics covered include installation, setup, user management, content administration, and advanced configuration settings.</p><drupal-media data-entity-type=\"media\" data-entity-uuid=\"0f75edae-ef95-44d2-b919-c8cf4770700c\">&nbsp;</drupal-media><drupal-media data-entity-type=\"media\" data-entity-uuid=\"07b7aa33-3b20-4719-a857-9bd05cb8091a\">&nbsp;</drupal-media>",
+                    "format": "content_format",
+                    "processed": "<p>Welcome to our product documentation center. This guide provides detailed information about features, configuration options, best practices, and troubleshooting procedures.</p>\n<div>\n  \n  \n  <div>\n    <div class=\"visually-hidden\">Document</div>\n              <div><span class=\"file file--mime-application-pdf file--application-pdf\"><a href=\"/sites/default/files/2026-06/ADM-1-3-20-SE-practice-1E_es-%282%29_2.pdf\" type=\"application/pdf\">ADM-1-3-20-SE-practice-1E_es-(2)_2.pdf</a></span>\n  <span>(219.56 KB)</span>\n</div>\n          </div>\n\n  <div>\n    <div>Veeva Id</div>\n              <div>1903</div>\n          </div>\n\n  <div>\n    <div>Veeva Description</div>\n              <div>Test</div>\n          </div>\n\n</div>\n<p><br>The attached PDF contains comprehensive documentation designed to help users understand and effectively utilize the platform. Topics covered include installation, setup, user management, content administration, and advanced configuration settings.</p>\n<div>\n  \n  \n  <div>\n    <div class=\"visually-hidden\">Document</div>\n              <div><span class=\"file file--mime-application-pdf file--application-pdf\"><a href=\"/sites/default/files/2026-06/ADM-1-3-20-SE-practice-1E_es-%282%29_1.pdf\" type=\"application/pdf\">ADM-1-3-20-SE-practice-1E_es-(2)_1.pdf</a></span>\n  <span>(219.56 KB)</span>\n</div>\n          </div>\n\n  <div>\n    <div>Veeva Id</div>\n              <div>1903</div>\n          </div>\n\n</div>\n<div>\n  \n  \n  <div>\n    <div class=\"visually-hidden\">Document</div>\n              <div><span class=\"file file--mime-application-pdf file--application-pdf\"><a href=\"/sites/default/files/2026-06/ADM-1-3-20-SE-practice-1E_es-%282%29_2.pdf\" type=\"application/pdf\">ADM-1-3-20-SE-practice-1E_es-(2)_2.pdf</a></span>\n  <span>(219.56 KB)</span>\n</div>\n          </div>\n\n  <div>\n    <div>Veeva Id</div>\n              <div>1903</div>\n          </div>\n\n  <div>\n    <div>Veeva Description</div>\n              <div>Test</div>\n          </div>\n\n</div>\n"
+                },
+                "field_description": "Welcome to our product documentation center. This guide provides detailed information about features, configuration options, best practices, and troubleshooting procedures.",
+                "field_seo_analysis": {
+                    "status": "0",
+                    "focus_keyword": "",
+                    "title": null,
+                    "description": null
+                },
+                "field_seo_description": null,
+                "field_seo_title": null
+            },
+            "relationships": {
+                "node_type": {
+                    "data": {
+                        "type": "node_type--node_type",
+                        "id": "6198ac2b-f24a-47b9-af04-b5d580180969",
+                        "meta": {
+                            "target_uuid": null,
+                            "drupal_internal__target_id": "page"
+                        }
+                    },
+                    "links": {
+                        "related": {
+                            "href": "https://pp52c03655dev.prod.acquia-sites.com/jsonapi/node/page/3434fabd-1fde-48cc-b321-04424a60b606/node_type?resourceVersion=id%3A61"
+                        },
+                        "self": {
+                            "href": "https://pp52c03655dev.prod.acquia-sites.com/jsonapi/node/page/3434fabd-1fde-48cc-b321-04424a60b606/relationships/node_type?resourceVersion=id%3A61"
+                        }
+                    }
+                },
+                "revision_uid": {
+                    "data": {
+                        "type": "user--user",
+                        "id": "a6b0dcd0-9e4b-4963-bf39-a1b7d77fc4ac",
+                        "meta": {
+                            "target_uuid": null,
+                            "drupal_internal__target_id": 1
+                        }
+                    },
+                    "links": {
+                        "related": {
+                            "href": "https://pp52c03655dev.prod.acquia-sites.com/jsonapi/node/page/3434fabd-1fde-48cc-b321-04424a60b606/revision_uid?resourceVersion=id%3A61"
+                        },
+                        "self": {
+                            "href": "https://pp52c03655dev.prod.acquia-sites.com/jsonapi/node/page/3434fabd-1fde-48cc-b321-04424a60b606/relationships/revision_uid?resourceVersion=id%3A61"
+                        }
+                    }
+                },
+                "uid": {
+                    "data": {
+                        "type": "user--user",
+                        "id": "a6b0dcd0-9e4b-4963-bf39-a1b7d77fc4ac",
+                        "meta": {
+                            "target_uuid": null,
+                            "drupal_internal__target_id": 1
+                        }
+                    },
+                    "links": {
+                        "related": {
+                            "href": "https://pp52c03655dev.prod.acquia-sites.com/jsonapi/node/page/3434fabd-1fde-48cc-b321-04424a60b606/uid?resourceVersion=id%3A61"
+                        },
+                        "self": {
+                            "href": "https://pp52c03655dev.prod.acquia-sites.com/jsonapi/node/page/3434fabd-1fde-48cc-b321-04424a60b606/relationships/uid?resourceVersion=id%3A61"
+                        }
+                    }
+                },
+                "field_featured_image": {
+                    "data": {
+                        "type": "media--image",
+                        "id": "46f43270-75f4-4d5f-ad02-cfee38c3ff4c",
+                        "meta": {
+                            "target_uuid": null,
+                            "drupal_internal__target_id": 71
+                        }
+                    },
+                    "links": {
+                        "related": {
+                            "href": "https://pp52c03655dev.prod.acquia-sites.com/jsonapi/node/page/3434fabd-1fde-48cc-b321-04424a60b606/field_featured_image?resourceVersion=id%3A61"
+                        },
+                        "self": {
+                            "href": "https://pp52c03655dev.prod.acquia-sites.com/jsonapi/node/page/3434fabd-1fde-48cc-b321-04424a60b606/relationships/field_featured_image?resourceVersion=id%3A61"
+                        }
+                    }
+                },
+                "field_seo_image": {
+                    "data": null,
+                    "links": {
+                        "related": {
+                            "href": "https://pp52c03655dev.prod.acquia-sites.com/jsonapi/node/page/3434fabd-1fde-48cc-b321-04424a60b606/field_seo_image?resourceVersion=id%3A61"
+                        },
+                        "self": {
+                            "href": "https://pp52c03655dev.prod.acquia-sites.com/jsonapi/node/page/3434fabd-1fde-48cc-b321-04424a60b606/relationships/field_seo_image?resourceVersion=id%3A61"
+                        }
+                    }
+                },
+                "field_tags": {
+                    "data": [],
+                    "links": {
+                        "related": {
+                            "href": "https://pp52c03655dev.prod.acquia-sites.com/jsonapi/node/page/3434fabd-1fde-48cc-b321-04424a60b606/field_tags?resourceVersion=id%3A61"
+                        },
+                        "self": {
+                            "href": "https://pp52c03655dev.prod.acquia-sites.com/jsonapi/node/page/3434fabd-1fde-48cc-b321-04424a60b606/relationships/field_tags?resourceVersion=id%3A61"
+                        }
+                    }
+                }
+            }
+        }
+    ],
+    "links": {
+        "self": {
+            "href": "https://pp52c03655dev.prod.acquia-sites.com/jsonapi/node/page?filter%5Bcreated-filter%5D%5Bcondition%5D%5Bpath%5D=created&filter%5Bcreated-filter%5D%5Bcondition%5D%5Boperator%5D=%3E&filter%5Bcreated-filter%5D%5Bcondition%5D%5Bvalue%5D=1782259200&sort=-created"
+        }
+    }
+}
